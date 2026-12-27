@@ -1,0 +1,5 @@
+target/
+.secrets/
+secret-mysql.yaml
+__pycache__/
+*.db

@@ -102,11 +102,5 @@ kubectl delete -f k8s/mysql-deployment.yaml -f k8s/mysql-service.yaml
 kubectl delete -f exercise/mysql-dynamic.yaml --ignore-not-found
 ```
 Après sauvegarde et uniquement si les données ne sont plus nécessaires, supprimer pvc-mysql et pvc-dynamic, puis pv-mysql et mysql-pass. Retain conserve le répertoire du PV statique ; la suppression du PVC dynamique peut détruire ses données selon la politique de la classe. Ne pas supprimer une StorageClass partagée.
- 
-## 8. Vérifications locales
-```bash
-python -m pip install pyyaml
-python scripts/check_manifests.py
-python scripts/persistence_demo.py
-```
-Les contrôles YAML vérifient les relations PV/PVC. Le test SQLite exécute une écriture et des lectures dans des processus distincts sur un fichier persistant, puis compare avec un dossier supprimé. Ce n'est pas un test MySQL/Kubernetes. Docker, Maven et Kubernetes ne sont pas disponibles dans l'environnement de préparation ; la connexion MySQL et la persistance réelle sur le cluster restent à tester.
+
+<img width="424" height="114" alt="image" src="https://github.com/user-attachments/assets/71e96ce7-f4df-40f0-93c8-64698b68c3fe" />
